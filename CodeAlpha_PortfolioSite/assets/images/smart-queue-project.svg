@@ -1,0 +1,71 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sqBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1033"/>
+      <stop offset="100%" stop-color="#0b0f1c"/>
+    </linearGradient>
+    <linearGradient id="sqHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="sqBtn" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#sqBg)"/>
+  <circle cx="90" cy="70" r="120" fill="#6366f1" opacity="0.16"/>
+  <circle cx="520" cy="340" r="130" fill="#22d3ee" opacity="0.1"/>
+
+  <!-- Phone frame -->
+  <rect x="215" y="26" width="170" height="348" rx="26" fill="#0d1220" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+  <rect x="227" y="46" width="146" height="308" rx="10" fill="rgba(255,255,255,0.03)"/>
+
+  <!-- App header -->
+  <rect x="227" y="46" width="146" height="58" rx="10" fill="url(#sqHeader)"/>
+  <text x="240" y="72" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#ffffff">Smart Queue</text>
+  <text x="240" y="90" font-family="monospace" font-size="8.5" fill="#e0e7ff">Now serving · Counter 3</text>
+
+  <!-- Queue position card -->
+  <rect x="238" y="114" width="124" height="52" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="250" y="134" font-family="monospace" font-size="9" fill="#94a3b8">Your position</text>
+  <text x="250" y="156" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700" fill="#22d3ee">#4</text>
+  <text x="300" y="156" font-family="monospace" font-size="8.5" fill="#a5b4fc">~12 min wait</text>
+
+  <!-- Queue list -->
+  <g>
+    <circle cx="250" cy="188" r="8" fill="#4ade80"/>
+    <rect x="264" y="182" width="80" height="6" rx="3" fill="rgba(255,255,255,0.18)"/>
+    <rect x="264" y="192" width="50" height="5" rx="2.5" fill="rgba(255,255,255,0.08)"/>
+
+    <circle cx="250" cy="216" r="8" fill="#fbbf24"/>
+    <rect x="264" y="210" width="80" height="6" rx="3" fill="rgba(255,255,255,0.18)"/>
+    <rect x="264" y="220" width="50" height="5" rx="2.5" fill="rgba(255,255,255,0.08)"/>
+
+    <circle cx="250" cy="244" r="8" fill="#a855f7"/>
+    <rect x="264" y="238" width="80" height="6" rx="3" fill="rgba(255,255,255,0.18)"/>
+    <rect x="264" y="248" width="50" height="5" rx="2.5" fill="rgba(255,255,255,0.08)"/>
+
+    <circle cx="250" cy="272" r="8" fill="#22d3ee"/>
+    <rect x="264" y="266" width="80" height="6" rx="3" fill="rgba(255,255,255,0.28)"/>
+    <rect x="264" y="276" width="50" height="5" rx="2.5" fill="rgba(255,255,255,0.14)"/>
+  </g>
+
+  <!-- CTA button -->
+  <rect x="238" y="300" width="124" height="32" rx="16" fill="url(#sqBtn)"/>
+  <text x="264" y="320" font-family="'Space Grotesk', sans-serif" font-size="10" font-weight="700" fill="#ffffff">Join Queue</text>
+
+  <!-- notch -->
+  <rect x="278" y="34" width="44" height="8" rx="4" fill="#0d1220"/>
+
+  <!-- floating badges -->
+  <g opacity="0.9">
+    <circle cx="150" cy="140" r="26" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="150" y="146" font-family="monospace" font-size="14" text-anchor="middle" fill="#22d3ee">⏱</text>
+  </g>
+  <g opacity="0.9">
+    <circle cx="450" cy="250" r="26" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+    <text x="450" y="256" font-family="monospace" font-size="14" text-anchor="middle" fill="#a855f7">✓</text>
+  </g>
+</svg>

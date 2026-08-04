@@ -1,0 +1,72 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tdBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b0f1c"/>
+    </linearGradient>
+    <linearGradient id="tdPath" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="towerBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="towerGlow">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#tdBg)"/>
+  <circle cx="500" cy="60" r="130" fill="#3b82f6" opacity="0.15"/>
+  <circle cx="60" cy="360" r="110" fill="#a855f7" opacity="0.12"/>
+
+  <!-- Grid ground -->
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <path d="M0 60 H600 M0 120 H600 M0 180 H600 M0 240 H600 M0 300 H600 M0 360 H600"/>
+    <path d="M60 0 V400 M140 0 V400 M220 0 V400 M300 0 V400 M380 0 V400 M460 0 V400 M540 0 V400"/>
+  </g>
+
+  <!-- Winding enemy path -->
+  <path d="M0 90 H180 V210 H420 V330 H600" fill="none" stroke="url(#tdPath)" stroke-width="42" stroke-linejoin="round"/>
+  <path d="M0 90 H180 V210 H420 V330 H600" fill="none" stroke="#0b0f1c" stroke-width="42" stroke-linejoin="round" stroke-dasharray="2 999" opacity="0"/>
+  <path d="M0 90 H180 V210 H420 V330 H600" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" stroke-dasharray="6 6" stroke-linejoin="round"/>
+
+  <!-- Enemies -->
+  <circle cx="120" cy="90" r="8" fill="#f87171"/>
+  <circle cx="180" cy="150" r="8" fill="#fb923c"/>
+  <circle cx="300" cy="210" r="8" fill="#fbbf24"/>
+  <circle cx="420" cy="270" r="8" fill="#f87171"/>
+
+  <!-- Towers -->
+  <g>
+    <circle cx="130" cy="250" r="42" fill="url(#towerGlow)"/>
+    <rect x="112" y="228" width="36" height="44" rx="6" fill="url(#towerBody)"/>
+    <polygon points="130,204 148,228 112,228" fill="#c7d2fe"/>
+    <circle cx="130" cy="250" r="6" fill="#22d3ee"/>
+  </g>
+
+  <g>
+    <circle cx="330" cy="120" r="42" fill="url(#towerGlow)"/>
+    <rect x="312" y="98" width="36" height="44" rx="6" fill="url(#towerBody)"/>
+    <polygon points="330,74 348,98 312,98" fill="#c7d2fe"/>
+    <circle cx="330" cy="120" r="6" fill="#22d3ee"/>
+  </g>
+
+  <g>
+    <circle cx="500" cy="270" r="42" fill="url(#towerGlow)"/>
+    <rect x="482" y="248" width="36" height="44" rx="6" fill="url(#towerBody)"/>
+    <polygon points="500,224 518,248 482,248" fill="#c7d2fe"/>
+    <circle cx="500" cy="270" r="6" fill="#22d3ee"/>
+  </g>
+
+  <!-- laser lines -->
+  <line x1="130" y1="250" x2="180" y2="150" stroke="#22d3ee" stroke-width="1.5" opacity="0.55"/>
+  <line x1="330" y1="120" x2="300" y2="210" stroke="#22d3ee" stroke-width="1.5" opacity="0.55"/>
+  <line x1="500" y1="270" x2="420" y2="270" stroke="#22d3ee" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- HUD -->
+  <rect x="18" y="18" width="130" height="40" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/>
+  <text x="32" y="43" font-family="monospace" font-size="14" fill="#e2e8f0">SCORE: 2,480</text>
+</svg>
